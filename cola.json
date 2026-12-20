@@ -199,6 +199,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "29-nintendo",
+      "nombre": "29 - Nintendo",
+      "fecha": "2027-01-01T14:00:00+01:00",
+      "caption": "Así empezó Nintendo: cartas de flores en Kioto, 1889\n\nAsí empezó Nintendo: mucho antes de las consolas, fue un taller de cartas de flores en Kioto. Según la propia empresa, en 1889 Fusajiro Yamauchi empezó a fabricar a mano cartas hanafuda, unas cartas con mala fama por su uso en las casas de juego. En 1949 la empresa pasó a su bisnieto, Hiroshi Yamauchi, un estudiante de derecho de 22 años (algunas fuentes dicen 21), que puso como condición ser el único Yamauchi en la compañía. Tras ver en 1956 que el negocio de las cartas tenía techo, en los años sesenta lo probó todo: taxis, arroz instantáneo, cochecitos de bebé. Lo de los hoteles por horas solo lo cuenta un libro de 1993 y no aparece en los informes de la empresa ni en la prensa de la época. El primer gran salvavidas fue el Ultra Hand (1966), un brazo de tijera que un técnico de mantenimiento, Gunpei Yokoi, se armó para matar el rato. En 1977 llegó su primera consola y en 1981, Donkey Kong.\n\n#nintendo #historiadenintendo #comoempezo #todoempezoasi #reels #videojuegos #hanafuda #japon #historia #marcas",
+      "portada": "portadas/29-nintendo.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
