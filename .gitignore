@@ -1,0 +1,4 @@
+nuevo_token.txt
+*.token
+.env
+__pycache__/
