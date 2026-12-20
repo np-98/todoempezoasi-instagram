@@ -259,6 +259,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "35-rolls-royce",
+      "nombre": "35 - Rolls-Royce",
+      "fecha": "2027-01-04T14:00:00+01:00",
+      "caption": "Volkswagen compró Rolls-Royce, pero BMW se quedó con el nombre\n\nEn 1998, Volkswagen ganó a BMW la subasta de Rolls-Royce: 430 millones de libras, más de 700 millones de dólares, por la fábrica de Crewe, Bentley, la rejilla y la figura del Espíritu del Éxtasis. Pero el nombre y el logo no estaban en venta: desde la quiebra de 1971 pertenecían a Rolls-Royce plc, la empresa de motores de avión, socia de BMW. Rolls-Royce plc se los licenció a BMW por 40 millones de libras, y las dos marcas acabaron repartiéndose: Volkswagen pudo usar el nombre hasta el 31 de diciembre de 2002 y se quedó con Bentley; desde el 1 de enero de 2003, los Rolls-Royce los hace BMW en Goodwood.\n\n#RollsRoyce #TodoEmpezóAsí #Historia #BMW #Volkswagen #Bentley #reels",
+      "portada": "portadas/35-rolls-royce.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
