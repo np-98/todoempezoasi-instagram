@@ -99,6 +99,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "18-bolsa",
+      "nombre": "18 - Bolsa",
+      "fecha": "2026-12-27T14:00:00+01:00",
+      "caption": "Así nació la bolsa: a mil holandeses no les devolvieron su dinero\n\nÁmsterdam, 1602. Para quitarle las especias de Asia a España y Portugal, Holanda crea una sola empresa, la Compañía de las Indias Orientales (VOC), y por primera vez cualquier vecino puede poner dinero y ser dueño. Uno de ellos es Pieter Harmensz, el mensajero del alcalde de su pueblo: 150 florines, en plazos. La promesa era devolver el dinero con ganancias en 1612… pero los directores lo metieron en la guerra y el gobierno les dio la razón. Atrapados, los holandeses inventaron la salida: venderle tu parte a otro. En 1611 ya tenían edificio: la primera bolsa del mundo. Después vinieron la burbuja de los Mares del Sur (1720), donde Isaac Newton perdió una fortuna; el acuerdo de Wall Street (1792); el crack de 1929 (−89 %); el Lunes Negro de 1987 (−22,6 % en un día) y 2008. Hoy, siete de cada diez operaciones en Estados Unidos las hace un algoritmo. ¿Y Pieter? Nunca vendió: su recibo, hallado en 2010 en el Westfries Archief, es la acción más antigua del mundo.\n\n#bolsa #historia #economia #inversion #reels #TodoEmpezóAsí",
+      "portada": "portadas/18-bolsa.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
