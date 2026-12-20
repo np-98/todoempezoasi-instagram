@@ -189,6 +189,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "28-lego",
+      "nombre": "28 - LEGO",
+      "fecha": "2026-12-31T18:00:00+01:00",
+      "caption": "Así empezó LEGO: el niño que, sin querer, quemó el taller de su padre\n\nAsí empezó LEGO: antes de los ladrillos de plástico, fue un taller de carpintería en Billund, Dinamarca, y después una fábrica de juguetes de madera. Ese negocio ardió tres veces. En 1924, el fuego lo prendieron sin querer dos niños del carpintero Ole Kirk Christiansen: uno de ellos, de cuatro años, era Godtfred. En 1942 se quemó la fábrica y el seguro no cubrió la pérdida. Y el 4 de febrero de 1960, ya con Godtfred al frente, se quemó parte de la fábrica de madera. Al día siguiente, según la propia empresa, Godtfred decidió dejar los juguetes de madera y quedarse solo con el ladrillo.\n\n#lego #historiadelego #comoempezo #todoempezoasi #reels #juguetes #historia #marcas #curiosidades #dinamarca",
+      "portada": "portadas/28-lego.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
