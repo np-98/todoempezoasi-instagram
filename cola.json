@@ -69,6 +69,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "15-ikea",
+      "nombre": "15- Ikea",
+      "fecha": "2026-12-25T18:00:00+01:00",
+      "caption": "Así empezó IKEA: un niño de 5 años vendiendo cerillos\n\nSmåland, Suecia, 1931: Ingvar Kamprad tiene cinco años y, con ayuda de su tía, compra cien cajas de cerillos para revenderlas una por una. Así empezó todo. A los 17 registra IKEA (sus iniciales, su granja Elmtaryd y su pueblo Agunnaryd), vende por correo y manda los paquetes en el camión de la leche. Llegan los muebles, el boicot de la competencia, las fábricas en Polonia, el paquete plano (1956, cuando una mesa no cupo en un auto), la tienda de Estocolmo de 1965 y el incendio de 1970 que abrió la bodega al cliente. En 1982 Kamprad pasa la empresa a una fundación en los Países Bajos, y la marca queda en otra fundación en Liechtenstein: sus críticos dicen que fue para pagar menos impuestos; él, que era para que IKEA nunca muriera. Mientras tanto, volaba en turista y manejaba un Volvo de 1993.\n\n#ikea #historia #emprendimiento #negocios #reels #TodoEmpezóAsí",
+      "portada": "portadas/15-ikea.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
