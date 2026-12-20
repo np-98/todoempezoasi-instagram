@@ -1,8 +1,10 @@
 """Publica en Instagram el vídeo de la cola al que le toca. Lo ejecuta GitHub Actions.
 
-Variables de entorno: IG_TOKEN (token largo de Instagram), IG_USER_ID, GITHUB_REPOSITORY.
+Variables de entorno: IG_TOKEN, IG_USER_ID, GITHUB_REPOSITORY.
+Por defecto usa la API con inicio de sesión unificado (graph.facebook.com) y un token de
+usuario del sistema que no caduca. Con IG_HOST=instagram usaría graph.instagram.com y
+renovaría el token cada 7 días (escribe `nuevo_token.txt`; el workflow lo guarda como secreto).
 Publica como mucho un vídeo por ejecución; los atrasados salen en las siguientes.
-Escribe `nuevo_token.txt` si ha renovado el token (el workflow lo guarda como secreto).
 """
 from __future__ import annotations
 
@@ -15,7 +17,8 @@ from pathlib import Path
 
 import requests
 
-API = "https://graph.instagram.com/v24.0"
+HOST_IG = os.environ.get("IG_HOST", "").strip().lower() == "instagram"
+API = "https://graph.instagram.com/v24.0" if HOST_IG else "https://graph.facebook.com/v24.0"
 COLA = Path("cola.json")
 REPO = os.environ["GITHUB_REPOSITORY"]
 TOKEN = os.environ.get("IG_TOKEN", "").strip()
@@ -95,6 +98,8 @@ def publicar(v: dict) -> str:
 
 
 def renovar_token(cola: dict) -> None:
+    if not HOST_IG:                    # token de usuario del sistema: no caduca
+        return
     ult = cola.get("token_renovado")
     if ult and datetime.fromisoformat(ult) > datetime.now(timezone.utc) - RENOVAR_CADA:
         return
@@ -125,10 +130,10 @@ def main() -> int:
         return 1 if pendientes else 0      # solo da error (y avisa) si ya había algo que publicar
     _SECRETOS[:] = [TOKEN]
     if os.environ.get("COMPROBAR") == "1":            # prueba manual: no publica nada
-        yo = api("GET", "me", fields="user_id,username,account_type")
+        yo = api("GET", IG_USER, fields="id,username")
         lim = api("GET", f"{IG_USER}/content_publishing_limit", fields="quota_usage,config")
-        log("Conectado como @", yo.get("username"), "| tipo:", yo.get("account_type"),
-            "| id coincide:", str(yo.get("user_id")) == IG_USER, "| cupo:", json.dumps(lim.get("data", lim)))
+        log("Conectado como @", yo.get("username"), "| id coincide:", str(yo.get("id")) == IG_USER,
+            "| cupo:", json.dumps(lim.get("data", lim)))
         return 0
     renovar_token(cola)
     ahora = datetime.now(timezone.utc)
