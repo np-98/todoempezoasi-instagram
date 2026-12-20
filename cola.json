@@ -179,6 +179,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "26-bmw",
+      "nombre": "26 - BMW",
+      "fecha": "2026-12-31T14:00:00+01:00",
+      "caption": "Así empezó la BMW de hoy: la noche en que casi fue de Mercedes\n\nAsí empezó la BMW de hoy: en una junta de accionistas de más de nueve horas, en Múnich, el 9 de diciembre de 1959. BMW perdía dinero y el consejo, con el Deutsche Bank detrás, proponía que la absorbiera Daimler-Benz, la fabricante de Mercedes; la oferta caducaba a medianoche. Un pequeño accionista, el comerciante de carbón Erich Nold, habló durante horas, y el abogado Friedrich Mathern, que representaba a unos concesionarios accionistas, impugnó las cuentas: con el 10 % del capital bastaba para aplazar la decisión. La oferta caducó, y en 1960 Herbert Quandt arriesgó su fortuna para sanear BMW. En 2025, la marca BMW vendió más autos que Mercedes.\n\n#bmw #mercedes #historia #comoempezo #todoempezoasi #reels #marcas #autos #curiosidades",
+      "portada": "portadas/26-bmw.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
