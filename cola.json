@@ -219,6 +219,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "31-samsung",
+      "nombre": "31 - Samsung",
+      "fecha": "2027-01-02T14:00:00+01:00",
+      "caption": "Samsung empezó vendiendo pescado seco y fideos\n\nEn 1938, en Daegu (Corea), Lee Byung-chul abrió con 30.000 wones una casa de comercio: vendía fruta, verdura y pescado seco a China y Manchuria, y fabricaba sus propios fideos. La llamó Samsung, «tres estrellas». Tardó 31 años en fabricar su primer aparato electrónico, y cuando quiso hacer televisores, 57 fabricantes pidieron al gobierno que lo frenara. Así empezó todo.\n\n#Samsung #TodoEmpezóAsí #Historia #Tecnología #Corea #Empresas #reels",
+      "portada": "portadas/31-samsung.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
