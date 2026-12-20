@@ -79,6 +79,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "16-g-shock",
+      "nombre": "16 - G-shock",
+      "fecha": "2026-12-26T14:00:00+01:00",
+      "caption": "Así empezó el G-Shock: se le rompió el reloj que le regaló su papá\n\nJapón: a Kikuo Ibe, ingeniero de Casio, se le zafa de la muñeca el reloj que su papá le regaló al entrar a la preparatoria, y se hace pedazos contra el piso. Así empezó todo. En 1981 entrega una propuesta de una sola línea —«un reloj que no se rompa aunque se caiga»— y se la aprueban sin planos ni pruebas. Durante casi dos años avienta prototipos desde la ventana del baño del tercer piso, diez metros hasta el concreto: más de doscientos rotos. Cuando ya iba a renunciar, ve en un parque a una niña botando una pelota y entiende que el corazón del reloj tenía que flotar por dentro. En abril de 1983 nace el G-Shock… y nadie lo quiere, hasta que un comercial en Estados Unidos con un jugador de hockey lo pone en boca de todos. Hoy van más de 150 millones, y en 2017 uno aguantó que le pasara encima un camión de 24.97 toneladas.\n\n#gshock #casio #relojes #historia #reels #TodoEmpezóAsí",
+      "portada": "portadas/16-g-shock.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
