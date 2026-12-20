@@ -139,6 +139,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "22-porsche-y-wolkswagen",
+      "nombre": "22 - Porsche y wolkswagen",
+      "fecha": "2026-12-29T14:00:00+01:00",
+      "caption": "Así empezó todo: Porsche quiso comprar Volkswagen… y acabó comprada\n\nLas dos nacieron del mismo hombre: Ferdinand Porsche diseñó el Vocho en los años treinta, y con piezas de Vocho se armó el primer Porsche. Sesenta años después, Wendelin Wiedeking manda en Porsche y Ferdinand Piëch, nieto del fundador, en Volkswagen. En 2005 Porsche compra el 20 % de Volkswagen «para protegerla», y no deja de comprar: 30, 35… y en secreto, con opciones, mucho más. El 26 de octubre de 2008 anuncia que ya controla el 74 %. Los fondos que apostaban a la caída entran en pánico y la acción pasa de 210 a 1.005 euros: por unas horas, Volkswagen es la empresa más valiosa del planeta. Pero todo estaba comprado con más de 10.000 millones prestados, en plena crisis. Porsche no puede pagar, pide ayuda a Volkswagen… y Piëch pone su precio. En 2009 Wiedeking renuncia y en 2012 Volkswagen se queda con el 100 % de Porsche. ¿Quién ganó? Las acciones nunca se vendieron: hoy la familia Porsche-Piëch tiene el 53,3 % de los votos de Volkswagen.\n\nLas imágenes son recreaciones: no muestran a las personas reales ni los logotipos de las marcas.\n\n#porsche #volkswagen #historia #reels #TodoEmpezóAsí",
+      "portada": "portadas/22-porsche-y-wolkswagen.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
