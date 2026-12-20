@@ -39,6 +39,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "12-hershey-s",
+      "nombre": "12 - Hershey's",
+      "fecha": "2026-12-24T14:00:00+01:00",
+      "caption": "Así empezó Hershey's: un niño que solo terminó 4.º de primaria\n\nMilton Hershey nació en una granja de Pensilvania en 1857, pasó por siete escuelas y solo terminó cuarto de primaria. A los 14 entró de aprendiz con un dulcero, a los 19 abrió su propia dulcería en Filadelfia… y quebró. Lo intentó en Chicago y en Nueva York, y fracasó otra vez. Hasta que un caramelo con leche fresca, aprendido en Denver, por fin funcionó. En 1900 vendió esa empresa por un millón de dólares y lo apostó todo a una barra de chocolate de 5 centavos, que costó lo mismo durante 69 años. No pudo tener hijos con su esposa Kitty, así que en 1909 abrieron una escuela para huérfanos. En 1911 pagó 300 dólares por un camarote en el Titanic, y canceló. En 1918, sin decírselo a nadie, le dio a la escuela todas sus acciones. Hoy el fideicomiso de la Milton Hershey School controla casi el 80 % de los votos de Hershey's, y más de 2,000 niños de familias sin recursos estudian y viven ahí gratis.\n\n#hersheys #historia #chocolate #emprendimiento #reels #TodoEmpezóAsí",
+      "portada": "portadas/12-hershey-s.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
