@@ -89,6 +89,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "17-red-bull",
+      "nombre": "17 - Red Bull",
+      "fecha": "2026-12-26T18:00:00+01:00",
+      "caption": "Así empezó Red Bull: un vendedor de pasta de dientes que no podía dormir\n\n1982: Dietrich Mateschitz, un austriaco que vendía pasta de dientes por todo el mundo, llega destruido por el jet lag a Tailandia. Le dan Krating Daeng, un jarabe que toman los traileros para no dormirse, y el cansancio desaparece. Así empezó todo. En 1984 se asocia con su creador, Chaleo Yoovidhya: medio millón de dólares cada uno, 49 % y 49 %, y 2 % para el hijo de Chaleo. El estudio de mercado es un desastre —no gusta el sabor, ni el logo, ni el nombre—, pero sigue. Como no tiene fábrica, se la pide a una fábrica familiar de jugos de manzana de los Alpes, Rauch, que en 1987 llenó las primeras latas… y las sigue llenando. Sale a la venta el 1 de abril de 1987, pierde dinero y varios países lo prohíben (Francia, doce años). En vez de anuncios, paga estudiantes, fiestas y locos que vuelan, hasta que en 2012 Felix Baumgartner salta desde 39 km y rompe la barrera del sonido ante 8 millones de personas en vivo. En 2025 vendió 13.969 millones de latas.\n\n#redbull #historia #marcas #emprendimiento #reels #TodoEmpezóAsí",
+      "portada": "portadas/17-red-bull.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
