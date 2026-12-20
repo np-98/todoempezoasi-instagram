@@ -209,6 +209,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "30-warren-buffett",
+      "nombre": "30 - Warren Buffett",
+      "fecha": "2027-01-01T18:00:00+01:00",
+      "caption": "Vendía Coca-Cola a 5 centavos: así empezó Warren Buffett\n\nA los 6 años compraba seis Coca-Colas por 25 centavos en la tienda de su abuelo y las revendía a 5 centavos cada una. A los 11 metió todos sus ahorros, 114,75 dólares, en tres acciones. En 2008 Forbes lo nombró el hombre más rico del mundo. Warren Buffett murió el 1 de diciembre de 2026, a los 96 años, y dejó casi toda su fortuna a la beneficencia: así empezó todo.\n\n#WarrenBuffett #TodoEmpezóAsí #Historia #Inversión #BerkshireHathaway #CocaCola #reels",
+      "portada": "portadas/30-warren-buffett.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
