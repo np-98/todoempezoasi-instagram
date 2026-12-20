@@ -239,6 +239,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "33-volvo",
+      "nombre": "33 - Volvo",
+      "fecha": "2027-01-03T14:00:00+01:00",
+      "caption": "(el que pediste):** Volvo compartió la patente de un invento que salva vidas\n\nEn 1958, Volvo contrató a Nils Bohlin, un ingeniero que venía de diseñar asientos eyectables en Saab. En cerca de un año diseñó el cinturón de tres puntos que usamos hoy: una sola cinta sobre el pecho y la cadera, fija al coche y que se abrocha con una mano. Volvo lo patentó y, según la propia marca, dejó que los demás fabricantes lo usaran sin cobrar. Así empezó el clic que escuchas cada vez que te subes a un coche.\n\n#Volvo #TodoEmpezóAsí #Historia #Coches #CinturónDeSeguridad #Inventos #reels",
+      "portada": "portadas/33-volvo.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
