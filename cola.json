@@ -299,6 +299,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "40-fanta",
+      "nombre": "40 - Fanta",
+      "fecha": "2027-01-06T14:00:00+01:00",
+      "caption": "Coca-Cola y Fanta: el refresco que nació cuando no podía llegar Coca-Cola\n\nCon la Segunda Guerra Mundial, el concentrado de Coca-Cola dejó de llegar a Alemania. Max Keith, al frente de la filial alemana de Coca-Cola, pidió a sus químicos una bebida nueva con lo que hubiera: suero de leche de las queserías y restos de manzana. Dicen que la llamó «las sobras de las sobras». Le pusieron Fanta, de «Fantasie». En 1943 se vendieron unos 3 millones de cajas. No la inventaron los nazis: la creó la filial de una empresa estadounidense. Tras la guerra volvió la Coca-Cola y aquella Fanta dejó de fabricarse. Solo quedó el nombre, hasta que en 1955, a propuesta de un embotellador de Nápoles, nació la Fanta de naranja con naranjas italianas.\n\n#Fanta #CocaCola #TodoEmpezóAsí #Historia #Marcas #reels",
+      "portada": "portadas/40-fanta.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
