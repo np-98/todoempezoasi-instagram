@@ -249,6 +249,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "34-apolo-13",
+      "nombre": "34 - Apolo 13",
+      "fecha": "2027-01-03T18:00:00+01:00",
+      "caption": "(el que pediste):** El reloj que ayudó a salvar al Apolo 13\n\nEn abril de 1970 explotó un tanque de oxígeno del Apolo 13. Para volver, Lovell, Swigert y Haise tuvieron que corregir el rumbo con la nave casi apagada: sin ordenador, apuntando con la Tierra y con una orden de Houston, «apagar a mano a los 14 segundos». Según su comandante, Jim Lovell, esos segundos los contaron con el Omega Speedmaster que Jack Swigert llevaba en la muñeca, un cronógrafo que nació en 1957 para las carreras de coches.\n\n#Apolo13 #TodoEmpezóAsí #Historia #NASA #Omega #Speedmaster #reels",
+      "portada": "portadas/34-apolo-13.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
