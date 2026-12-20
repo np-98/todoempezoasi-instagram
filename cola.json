@@ -149,6 +149,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "23-starbucks",
+      "nombre": "23 - Starbucks",
+      "fecha": "2026-12-29T18:00:00+01:00",
+      "caption": "Así empezó Starbucks: casi no lo contratan… y les compró la empresa\n\nAsí empezó Starbucks: en 1971 era una tienda de Seattle que vendía granos, té y especias, y la taza de café solo se daba de muestra. Un vendedor de artículos de cocina, Howard Schultz, pidió trabajo, los dueños votaron que no… y cinco años después les compró la empresa por 3.8 millones de dólares.\n\n#starbucks #historia #cafe #comoempezo #todoempezoasi #reels #howardschultz #marcas",
+      "portada": "portadas/23-starbucks.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
