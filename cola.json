@@ -169,6 +169,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "25-bosch",
+      "nombre": "25 - Bosch",
+      "fecha": "2026-12-30T18:00:00+01:00",
+      "caption": "Así empezó Bosch: el taller que hoy es casi todo de una fundación\n\nAsí empezó Bosch: en 1886, Robert Bosch abrió con 25 años un taller en un patio trasero de Stuttgart, con la herencia de su padre y dos empleados. El magneto de encendido y la bujía lo llevaron a todo el mundo. Bajó la jornada a ocho horas, pagó sueldos altos y dejó escrito que su fortuna sirviera a la salud y la educación. En 1964, 22 años después de su muerte, sus herederos traspasaron la mayoría de la empresa a lo que hoy es la Fundación Robert Bosch, que tiene cerca del 94 % del capital, cobra su parte de las ganancias y no vota.\n\n#bosch #historia #comoempezo #todoempezoasi #reels #marcas #robertbosch #curiosidades",
+      "portada": "portadas/25-bosch.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
