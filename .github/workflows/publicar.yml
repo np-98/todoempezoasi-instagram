@@ -32,7 +32,7 @@ jobs:
       - name: Publicar lo que toca
         id: pub
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_TOKEN: ${{ secrets.IGTEA_TOKEN }}
           IG_USER_ID: ${{ secrets.IGTEA_USER_ID }}
           COMPROBAR: ${{ github.event_name == 'workflow_dispatch' && inputs.comprobar && '1' || '0' }}
         run: python publicar.py
@@ -42,7 +42,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           if [ -f nuevo_token.txt ]; then
-            gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY" < nuevo_token.txt
+            gh secret set IGTEA_TOKEN --repo "$GITHUB_REPOSITORY" < nuevo_token.txt
             rm nuevo_token.txt
           fi
       - name: Guardar estado de la cola
