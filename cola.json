@@ -289,6 +289,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "39-mercedes",
+      "nombre": "39 - Mercedes",
+      "fecha": "2027-01-05T18:00:00+01:00",
+      "caption": "Así empezó Mercedes: el nombre de una niña que nunca tuvo coche\n\nEn 1899, en Niza, el hombre de negocios austriaco Emil Jellinek vendía coches a los millonarios de la Riviera e inscribía los suyos en las carreras con un seudónimo: Mercedes, el nombre de su hija de nueve años. En marzo de 1900 murió un piloto de Daimler en una subida de montaña junto a Niza; Jellinek culpó a un coche demasiado alto y pidió otro más largo, más ancho y más bajo, que diseñó Wilhelm Maybach. En abril de 1900 encargó 36 coches por unos 550.000 marcos, con la exclusiva de venta y una condición: que se llamaran Mercedes. El primero llegó a Niza en diciembre de 1900 y hoy se considera el primer coche moderno. En 1902 Daimler registró la marca, y en 1903 el padre se cambió el apellido a Jellinek-Mercedes. Su hija, Mercedes Jellinek, murió en Viena en 1929, con 39 años, sin haber tenido nunca un coche.\n\n#Mercedes #MercedesBenz #TodoEmpezóAsí #Historia #Coches #reels",
+      "portada": "portadas/39-mercedes.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
