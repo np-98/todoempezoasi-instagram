@@ -109,6 +109,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "19-zara",
+      "nombre": "19 - Zara",
+      "fecha": "2026-12-27T18:00:00+01:00",
+      "caption": "Así empezó Zara: el niño que no veía por encima del mostrador\n\nA Coruña, años 40. Un niño de doce años acompaña a su madre a la tienda y, desde el otro lado de un mostrador demasiado alto, oye una voz: «ya no le puedo fiar más». Ese niño es Amancio Ortega. Deja la escuela, a los catorce hace recados en una camisería y en 1963, con Rosalía Mera, empieza a coser batas: la empresa se llama GOA, sus iniciales al revés. En 1975 abre su primera tienda; iba a llamarse Zorba, pero el nombre ya lo tenía un bar y las letras estaban pagadas, así que las reacomodó: Zara. Mientras la marca llenaba el mundo de tiendas, su dueño seguía sin cara. Hasta 1999, cuando Inditex iba a salir a bolsa y aceptó posar quince minutos para el informe anual. Nunca ha dado una entrevista. ¿Lo que temía perder? Pasear por la playa y tomarse un café leyendo el periódico sin que nadie lo mirara.\n\n#zara #amancioortega #historia #emprendimiento #reels #TodoEmpezóAsí",
+      "portada": "portadas/19-zara.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
