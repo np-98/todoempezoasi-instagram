@@ -124,6 +124,12 @@ def main() -> int:
         log("Faltan los secretos IG_TOKEN / IG_USER_ID: no se publica nada.")
         return 1 if pendientes else 0      # solo da error (y avisa) si ya había algo que publicar
     _SECRETOS[:] = [TOKEN]
+    if os.environ.get("COMPROBAR") == "1":            # prueba manual: no publica nada
+        yo = api("GET", "me", fields="user_id,username,account_type")
+        lim = api("GET", f"{IG_USER}/content_publishing_limit", fields="quota_usage,config")
+        log("Conectado como @", yo.get("username"), "| tipo:", yo.get("account_type"),
+            "| id coincide:", str(yo.get("user_id")) == IG_USER, "| cupo:", json.dumps(lim.get("data", lim)))
+        return 0
     renovar_token(cola)
     ahora = datetime.now(timezone.utc)
     toca = [v for v in cola["videos"]

@@ -5,7 +5,12 @@ on:
     # Cada 15 min entre las 11:00 y las 17:45 UTC: cubre las 14:00 y las 18:00 de Madrid
     # en invierno (UTC+1) y en verano (UTC+2). El script solo publica lo que ya toca.
     - cron: "*/15 11-17 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      comprobar:
+        description: "Solo comprobar la conexión con Instagram (no publica)"
+        type: boolean
+        default: true
 
 concurrency:
   group: publicar
@@ -29,6 +34,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          COMPROBAR: ${{ github.event_name == 'workflow_dispatch' && inputs.comprobar && '1' || '0' }}
         run: python publicar.py
       - name: Guardar token renovado
         if: always()
