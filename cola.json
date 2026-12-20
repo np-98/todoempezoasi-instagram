@@ -229,6 +229,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "32-kodak",
+      "nombre": "32 - Kodak",
+      "fecha": "2027-01-02T18:00:00+01:00",
+      "caption": "Kodak inventó la cámara que acabaría amenazando su imperio\n\nEn diciembre de 1975, Steven Sasson, un ingeniero de Kodak de 25 años, armó con piezas sobrantes la primera cámara digital portátil: pesaba 3,6 kilos, tardaba 23 segundos en grabar una foto en una cinta de casete y tenía 10.000 píxeles. Según él, la reacción de los jefes fue: «Qué bonito, pero no se lo cuentes a nadie». Así empezó la fotografía digital, dentro de la empresa que vivía del rollo desde que George Eastman lanzó su primera cámara en 1888.\n\n#Kodak #TodoEmpezóAsí #Historia #Fotografía #Tecnología #Empresas #reels",
+      "portada": "portadas/32-kodak.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
