@@ -159,6 +159,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "24-estrellas-michelin",
+      "nombre": "24 - Estrellas Michelin",
+      "fecha": "2026-12-30T14:00:00+01:00",
+      "caption": "Así empezaron las estrellas Michelin: un regalo de una fábrica de llantas\n\nAsí empezaron las estrellas Michelin: en 1900, cuando en Francia había menos de 3,000 autos, los hermanos Michelin regalaban una guía con mapas, talleres y médicos para que la gente manejara más… y gastara llantas. En 1920 empezó a cobrarse, luego recomendó restaurantes, y en 1926 llegó la primera estrella. Hoy una estrella «vale la pena parar», dos «valen el desvío» y tres «valen el viaje».\n\n#michelin #estrellasmichelin #historia #comoempezo #todoempezoasi #reels #restaurantes #marcas",
+      "portada": "portadas/24-estrellas-michelin.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
