@@ -129,6 +129,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "21-jack-daniels",
+      "nombre": "21 - Jack Daniels",
+      "fecha": "2026-12-28T18:00:00+01:00",
+      "caption": "Así empezó Jack Daniel's: lo que la marca calló 150 años\n\nAsí empezó Jack Daniel's: a un niño que se fue de su casa le enseñó a hacer whiskey Nathan «Nearest» Green, un hombre esclavizado que llevaba el alambique de un predicador en Tennessee. Fue su primer maestro destilador… y la marca tardó 150 años en contarlo.\n\n#jackdaniels #historia #whiskey #comoempezo #todoempezoasi #reels #tennessee #marcas",
+      "portada": "portadas/21-jack-daniels.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
