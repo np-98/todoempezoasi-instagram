@@ -49,6 +49,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "13-bimbo",
+      "nombre": "13 - Bimbo",
+      "fecha": "2026-12-24T18:00:00+01:00",
+      "caption": "Así empezó Bimbo: por un pan que llegaba con hoyos\n\nCiudad de México, 1936. Lorenzo Servitje tenía 18 años y quería ser sacerdote, pero su papá murió y le dejó una pastelería: El Molino. Ahí vendían sándwiches con pan de caja de Pan Ideal, el único que lo hacía… y llegaba viejo, en papel encerado y a veces con hoyos. Su tío Jaime Sendra le propuso hacerlo ellos mismos. El nombre «Super Pan» no se pudo registrar, así que ganó una mezcla de Bingo y Bambi: Bimbo. El osito salió de una tarjeta de Navidad que dibujó Anita Mata, la esposa de Jaime Sendra. El 2 de diciembre de 1945 arrancaron con 34 personas y 10 camiones: pan del día, en celofán, y retirando el que no se vendía. Desde 1998 compraron en EE. UU. Mrs Baird's, luego Thomas', Entenmann's y Oroweat (2002), Weston Foods (2008, 2,380 millones de dólares) y Sara Lee (2011). Los Takis nacieron en México en 1999. Hoy Grupo Bimbo es la panadería más grande del mundo, con más de 100 marcas, y vende más en Norteamérica que en México… sin cambiarle el nombre a las marcas que los gringos ya querían.\n\n#bimbo #historia #emprendimiento #mexico #reels #TodoEmpezóAsí",
+      "portada": "portadas/13-bimbo.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
