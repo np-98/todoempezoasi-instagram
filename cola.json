@@ -59,6 +59,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "14-f1",
+      "nombre": "14 - F1",
+      "fecha": "2026-12-25T14:00:00+01:00",
+      "caption": "Así empezó la Fórmula 1: sin cinturón… a propósito\n\nSilverstone, 13 de mayo de 1950: un antiguo aeropuerto militar inglés, pacas de paja, tambos de aceite y el rey Jorge VI en la tribuna. Así empezó la Fórmula 1. Ganó Nino Farina con un Alfa Romeo de antes de la guerra que la marca escondió durante el conflicto bajo leña, en una granja con cerdos. Los pilotos corrían sin cinturón: muchos creían que era mejor salir despedidos que quedar atrapados en un auto en llamas. De ahí al motor trasero de Cooper (1959), los alerones (1968), la lucha de Jackie Stewart por la seguridad tras su accidente de 1966, el cinturón obligatorio a principios de los 70, el turbo de Renault (1977), el auto ventilador de Brabham (1978), el primer chasis de carbono de McLaren (1981), los turbos de unos 1,400 caballos (1986), Imola 1994 y el halo (2018), que salvó a Romain Grosjean en Baréin 2020. Hoy, en 2026: autos más chicos, mitad eléctricos y con combustible sostenible… y un campeón italiano de 20 años, como el primero.\n\n#f1 #formula1 #historia #automovilismo #reels #TodoEmpezóAsí",
+      "portada": "portadas/14-f1.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
