@@ -119,6 +119,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "20-cocacola",
+      "nombre": "20 - Cocacola",
+      "fecha": "2026-12-28T14:00:00+01:00",
+      "caption": "Así empezó la Coca-Cola: su inventor la vendió por 1.750 dólares\n\nGeorgia, 1865. Un farmacéutico, John Pemberton, recibe un sablazo en la guerra civil y le dan morfina para el dolor. El dolor se va; la morfina se queda. Busca su propia cura: vino, hoja de coca y nuez de cola. En 1886 Atlanta prohíbe el alcohol, le quita el vino, le pone azúcar y el 8 de mayo lleva la jarra a una farmacia del centro: cinco centavos el vaso. Su contador, Frank Robinson, le pone nombre y lo escribe con la letra que hoy conoce todo el mundo. El primer año fue un fracaso: nueve vasos al día. Enfermo y sin dinero, Pemberton vendió su invento en pedazos. Del otro lado de la mesa, Asa Candler, que se quedó con todo por unos 2.300 dólares. Pemberton murió en agosto de 1888 con unos 1.750. En 1919 la empresa se vendió por 25 millones, y la fórmula, que hasta entonces no estaba escrita, quedó en un banco como garantía. Hoy está en una bóveda que puedes ver, pero nunca abrir.\n\n#cocacola #historia #emprendimiento #reels #TodoEmpezóAsí",
+      "portada": "portadas/20-cocacola.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
