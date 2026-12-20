@@ -33,7 +33,7 @@ jobs:
         id: pub
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_USER_ID: ${{ secrets.IGTEA_USER_ID }}
           COMPROBAR: ${{ github.event_name == 'workflow_dispatch' && inputs.comprobar && '1' || '0' }}
         run: python publicar.py
       - name: Guardar token renovado
