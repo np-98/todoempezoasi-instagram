@@ -279,6 +279,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "37-red-bull-f1",
+      "nombre": "37 - Red Bull F1",
+      "fecha": "2027-01-05T14:00:00+01:00",
+      "caption": "Red Bull: el equipo de Fórmula 1 que costó «un dólar»\n\nEn 1999 Ford compró el equipo de Jackie Stewart y lo convirtió en Jaguar Racing. En cinco temporadas sumó dos podios y ninguna victoria, y en Mónaco 2004 perdió hasta un diamante que llevaba en el morro de uno de sus coches. Ese septiembre lo puso en venta. El 15 de noviembre de 2004, último día para inscribirse en el campeonato siguiente, anunció comprador: Red Bull, de Dietrich Mateschitz. El precio nunca se publicó; la prensa habló de una cifra simbólica, y la versión más repetida es un dólar. La condición era lo caro: garantizar más de 200 millones de libras de inversión en tres años. Con Christian Horner (31 años) al mando y Adrian Newey en el diseño, Red Bull tardó cuatro temporadas en ganar su primera carrera; antes la ganó su equipo pequeño, Toro Rosso, con Sebastian Vettel. Después llegaron seis títulos de constructores y ocho de pilotos. Y en 2026 Ford ha vuelto a la Fórmula 1 como socio técnico… de Red Bull.\n\n#RedBull #Formula1 #F1 #TodoEmpezóAsí #Ford #Historia #reels",
+      "portada": "portadas/37-red-bull-f1.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
