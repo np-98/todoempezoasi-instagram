@@ -322,6 +322,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "41-rolex-daytona",
+      "nombre": "41 - Rolex Daytona",
+      "fecha": "2027-01-05T18:00:00+01:00",
+      "caption": "Rolex Daytona: el reloj que las tiendas rebajaban y se vendió por 17,8 millones\n\nEn 1963 Rolex lanzó un cronógrafo para pilotos al que poco después llamó Daytona. Se vendía mal: había que darle cuerda a mano cuando ya mandaban los automáticos, y muchas tiendas lo ofrecían con descuento. Su versión de esfera «exótica», con números art déco, gustaba todavía menos. Hacia 1968, durante el rodaje de «Winning», Joanne Woodward le regaló uno a Paul Newman con un grabado detrás: «Drive carefully me». Newman lo llevó quince años, y en el verano de 1984 se lo regaló a James Cox, el novio de su hija Nell, que no tenía reloj. Cox lo guardó 33 años. En 2017 Phillips lo subastó en Nueva York: 17,8 millones de dólares con comisión, récord de reloj de pulsera en subasta hasta entonces.\n\nLas imágenes son recreaciones generadas con IA, no fotografías reales.\n\n#Rolex #RolexDaytona #PaulNewman #TodoEmpezóAsí #Historia #Relojes #reels",
+      "portada": "portadas/41-rolex-daytona.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
