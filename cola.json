@@ -332,6 +332,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "43-7-eleven",
+      "nombre": "43 - 7-Eleven",
+      "fecha": "2027-01-06T14:00:00+01:00",
+      "caption": "7-Eleven: la tienda americana que acabó comprada por su socio japonés\n\n7-Eleven nació en Dallas en 1927, en una empresa que vendía bloques de hielo: la Southland. En 1946 tomó su nombre del horario, de 7 de la mañana a 11 de la noche. En 1973, la cadena japonesa Ito-Yokado firmó una licencia para usar el nombre en Japón, empujada por Toshifumi Suzuki, y abrió su primera tienda en Tokio el 15 de mayo de 1974. No copió el modelo: lo adaptó, con onigiris empacados para que el alga no se ablandara. En 1987 la familia Thompson compró la Southland con dinero prestado y la deuda la ahogó. En 1991, la empresa japonesa que le pagaba por el nombre se quedó con el 70 % por unos 430 millones de dólares. Hoy hay más 7-Eleven en Japón que en Estados Unidos.\n\nLas imágenes son recreaciones generadas con IA, no fotografías reales.\n\n#7Eleven #Japón #Negocios #TodoEmpezóAsí #Historia #Marcas #reels",
+      "portada": "portadas/43-7-eleven.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
