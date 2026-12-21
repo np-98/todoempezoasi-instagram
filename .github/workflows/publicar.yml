@@ -6,6 +6,7 @@ on:
     # en invierno (UTC+1) y en verano (UTC+2). El script solo publica lo que ya toca.
     # El cron queda ligado al último usuario que tocó este archivo: debe ser np-98 (dueño del repo).
     - cron: "*/15 11-17 * * *"
+    - cron: "5 19 21 12 *"   # PRUEBA: hoy 21-dic a las 20:05 de Madrid (quitar después)
   workflow_dispatch:
     inputs:
       comprobar:
