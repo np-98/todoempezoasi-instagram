@@ -351,6 +351,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "42-porsche",
+      "nombre": "42 - Porsche",
+      "fecha": "2027-01-06T18:00:00+01:00",
+      "caption": "Porsche: la marca de lujo que los métodos de Toyota ayudaron a salvar\n\nA principios de los 90 Porsche se hundía: en 1993 vendió unos 14.000 coches, frente a unos 50.000 siete años antes, y a finales de 1992 perdía unos 240 millones de marcos. Wendelin Wiedeking, que tomó el mando en octubre de 1992, se llevó a sus directivos a ver fábricas de Japón y trajo a Stuttgart a consultores formados en Toyota, dirigidos por Chihiro Nakao. Según se cuenta, Nakao vio que la fábrica de Zuffenhausen parecía un almacén y le dio a Wiedeking una sierra circular para cortar las estanterías por la mitad: menos piezas guardadas y cada pieza justo a tiempo. Montar un 911 pasó de unas 120 horas a unas 60. Con el Boxster, presentado en Detroit en 1993, Porsche volvió a crecer. Hoy entrega casi 280.000 coches al año.\n\nLas imágenes son recreaciones generadas con IA, no fotografías reales.\n\n#Porsche #Toyota #Kaizen #TodoEmpezóAsí #Historia #Coches #reels",
+      "portada": "portadas/42-porsche.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
