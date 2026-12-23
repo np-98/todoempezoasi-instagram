@@ -364,6 +364,16 @@
       "ia": true,
       "estado": "pendiente",
       "intentos": 0
+    },
+    {
+      "id": "27-hudson",
+      "nombre": "27 - Hudson",
+      "fecha": "2027-01-07T14:00:00+01:00",
+      "caption": "Así empezó el milagro del Hudson: una bandada de gansos\n\nAsí empezó el milagro del Hudson: el 15 de enero de 2009, a casi 900 metros sobre Nueva York, una bandada de gansos canadienses dejó casi sin empuje los dos motores del vuelo 1549 de US Airways. El control aéreo le ofreció volver a LaGuardia, y Sully pidió probar en Teterboro; al final, el capitán Chesley «Sully» Sullenberger y el copiloto Jeff Skiles amerizaron en el río Hudson unos tres minutos y medio después del choque. Sobrevivieron las 155 personas a bordo. Meses después, en simuladores, algunos pilotos sí volvían a LaGuardia, pero solo girando en el instante del golpe.\n\n#vuelo1549 #milagrodelhudson #sully #aviacion #historia #comoempezo #todoempezoasi #reels #nuevayork #curiosidades",
+      "portada": "portadas/27-hudson.jpg",
+      "ia": true,
+      "estado": "pendiente",
+      "intentos": 0
     }
   ]
 }
